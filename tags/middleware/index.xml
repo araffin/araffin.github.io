@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Middleware, | Antonin Raffin | Homepage</title>
+    <link>/tags/middleware/</link>
+      <atom:link href="/tags/middleware/index.xml" rel="self" type="application/rss+xml" />
+    <description>Middleware,</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><copyright>© 2018 - 2026</copyright><lastBuildDate>Wed, 19 Aug 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>img/map[gravatar:%!s(bool=false) shape:circle]</url>
+      <title>Middleware,</title>
+      <link>/tags/middleware/</link>
+    </image>
+    
+    <item>
+      <title>Links and Nodes: Middleware for distributed real-time robotic systems</title>
+      <link>/publication/links-nodes-joss/</link>
+      <pubDate>Wed, 19 Aug 2026 00:00:00 +0000</pubDate>
+      <guid>/publication/links-nodes-joss/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>

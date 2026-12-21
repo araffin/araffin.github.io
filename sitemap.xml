@@ -26,6 +26,42 @@
     <loc>/talk/uni-stuttgart-26-pg/</loc>
     <lastmod>2026-11-24T14:30:00+00:00</lastmod>
   </url><url>
+    <loc>/publication_types/2/</loc>
+    <lastmod>2026-08-19T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>/authors/florian-schmidt/</loc>
+    <lastmod>2026-08-19T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>/authors/jan-cremer/</loc>
+    <lastmod>2026-08-19T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>/authors/johannes-nix/</loc>
+    <lastmod>2026-08-19T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>/publication/links-nodes-joss/</loc>
+    <lastmod>2026-08-19T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>/authors/maxime-chalon/</loc>
+    <lastmod>2026-08-19T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>/authors/maximilian-muhlbauer/</loc>
+    <lastmod>2026-08-19T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>/tags/middleware/</loc>
+    <lastmod>2026-08-19T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>/publication_types/</loc>
+    <lastmod>2026-08-19T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>/publication/</loc>
+    <lastmod>2026-08-19T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>/tags/robotics/</loc>
+    <lastmod>2026-08-19T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>/authors/timo-bachmann/</loc>
+    <lastmod>2026-08-19T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>/talk/rlc26-autorl-out-box/</loc>
     <lastmod>2026-08-15T16:00:00+00:00</lastmod>
   </url><url>
@@ -54,9 +90,6 @@
     <lastmod>2025-10-28T09:00:00+00:00</lastmod>
   </url><url>
     <loc>/talk/write-easy-use-software/</loc>
-    <lastmod>2025-09-27T08:00:00+00:00</lastmod>
-  </url><url>
-    <loc>/tags/robotics/</loc>
     <lastmod>2025-09-27T08:00:00+00:00</lastmod>
   </url><url>
     <loc>/post/rl102/</loc>
@@ -105,12 +138,6 @@
     <lastmod>2023-10-04T00:00:00+00:00</lastmod>
   </url><url>
     <loc>/authors/olivier-sigaud/</loc>
-    <lastmod>2023-10-04T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>/publication_types/</loc>
-    <lastmod>2023-10-04T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>/publication/</loc>
     <lastmod>2023-10-04T00:00:00+00:00</lastmod>
   </url><url>
     <loc>/tags/reinforcement-learning/</loc>
@@ -178,9 +205,6 @@
   </url><url>
     <loc>/authors/weixun-wang/</loc>
     <lastmod>2022-04-27T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>/publication_types/2/</loc>
-    <lastmod>2021-12-04T00:00:00+00:00</lastmod>
   </url><url>
     <loc>/authors/adam-gleave/</loc>
     <lastmod>2021-12-04T00:00:00+00:00</lastmod>
